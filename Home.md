@@ -69,5 +69,5 @@ Please review the following links for communications channels we will use to hel
 * Find us on [flowdock Docker Hub](https://www.flowdock.com/app/hpe/docker-hub) flow.
 * Find us on [GitHub Enterprise](https://github.hpe.com/DockerHub), here you can find [roadmap information](https://github.hpe.com/DockerHub/roadmap) as well.
 
-## Intro Videoa
+## Intro Videos
 [![HPE Docker Hub service intro](https://raw.github.hpe.com/DockerHub/dockerhub-docs/master/images/devops_day_5902.png)](https://irock.jiveon.com/videos/5902)
