@@ -1,8 +1,8 @@
 ## Topics
 
-* [addison](#adison)
-* [addison-cli](#adisoncli)
-* [addison-template](adisontemplate)
+* [addison](#addison)
+* [addison-cli](#addison-cli)
+* [addison-template](addison-template)
 
 Open, easy, auto documented and instrumented like crazy... and 100% available for the entire enterprise. Deploy a demo API from start to deployed on our open source HPE IT PaaS in... 20 seconds. Not days, not hours, not minutes... seconds.
 
