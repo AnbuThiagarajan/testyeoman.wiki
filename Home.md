@@ -6,16 +6,16 @@ Want to use HPE Docker Hub for storing your image content inside HPE?  Well you'
 
 ## Topics
 
-* [FAQ](FAQ.md)
-* [Reporting Issues](#reporting-issues)
-* [Service Availability](#service-availability)
-* [Community Contributions](contributing.md)
-* [Communication](#communication)
-* [Docker Engine Configuration](Docker-Engine-Configuration.md)
-* [Pushing images to HPE Docker Hub](Push-your-first-image.md)
-* [Using official images](Using-official-images.md)
-* [External Training](Docker-external-training.md)
-* [Video Training](#intro-video)
+1. * [FAQ](FAQ.md)
+1. * [Reporting Issues](#reporting-issues)
+1. * [Service Availability](#service-availability)
+1. * [Community Contributions](contributing.md)
+1. * [Communication](#communication)
+1. * [Docker Engine Configuration](Docker-Engine-Configuration.md)
+1. * [Pushing images to HPE Docker Hub](Push-your-first-image.md)
+1. * [Using official images](Using-official-images.md)
+1. * [External Training](Docker-external-training.md)
+1. * [Video Training](#intro-video)
 
 ## Reporting Issues
 
