@@ -20,6 +20,6 @@ It's appropriate that security is at the top of our list as it's a top job for e
 Authentication is natively integrated and is fully configurable at the individual route level both in terms of if a scheme is used on a route at all and which type of scheme is used. To help ensure you are always aware of which routes are secure even while in development, when running your API locally you have visibility to which routes are secured and the associated strategy name as depicted below:
 
 
-#adison
+#addison
 adison
 adison
