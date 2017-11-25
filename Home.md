@@ -4,7 +4,7 @@
 * [addison-cli](#addison-cli)
 * [addison-template](addison-template)
 
-Open, easy, auto documented and instrumented like crazy... and 100% available for the entire enterprise. Deploy a demo API from start to deployed on our open source HPE IT PaaS in... 20 seconds. Not days, not hours, not minutes... seconds.
+Open, and easy, auto documented and instrumented like crazy... and 100% available for the entire enterprise. Deploy a demo API from start to deployed on our open source HPE IT PaaS in... 20 seconds. Not days, not hours, not minutes... seconds.
 
 Work in a HPE product team? No worries. Addisions was designed with the enterprise in mind- the entire enterprise- and is available to everyone.
 
